@@ -14,7 +14,8 @@ Primary Source of Data
 
 Solar System Display
 ![Alt Text!](https://0de1f7d7-a-62cb3a1a-s-sites.googlegroups.com/site/kberrycs526project2/home/features/Neo1.PNG?attachauth=ANoY7cr0FCeCZD0U2pZPbxmZl0l5e8WluFl-jaUL9Vh0ncBgwq0IcRBpBA4YgQPhx3XGhAIfcTrxmFrMQzuz-Xe-528PFeANyiKJ1MDe14s4xt-5k2JqIq6Q8qAvtz4QMlhDb7WMSpJY8NF4AMGGhJMtF1fdGM8oA5SGMN88eI4AM1ToZb18-SA3NC3tEQys7TWSuXvMc86cvIiAMCcxF-pfY11MRwxDggaA7RIL3HMJWa-OVbLjV0Y%3D&attredirects=0)
-     The systemsNeo exoplanet simulator will begin with a center area showing a three dimensional simulation of our solar system.  The side areas will contain partially transparent walls, which are described below.   You can change which system is shown in the center area via the menu option "".
+     
+The systemsNeo exoplanet simulator will begin with a center area showing a three dimensional simulation of our solar system.  The side areas will contain partially transparent walls, which are described below.   You can change which system is shown in the center area via the menu option "".
 The objects are initially shown at the following ratios:
 
 orbitScaleFactor = 0.00001 * 149597871  #Xml is in Au
@@ -22,16 +23,16 @@ planetScaleFactor = 0.1 * 69911                 #Xml is in jupiter radii
 sunScaleFactor = 0.001 * 695500              #XmL is in sun radii
 overallScaleFactor = 0.00025
 
-Outside of our own solar system the planet's are textured based on their mass: with roughly Earth Mass <= (0.00315*2)) planets About Earth-Sized "kcloud.png"
-Mass <= (0.00315*10)): #Super Earth "searth.png"
-Mass <= (0.00315*15)): #About Mini-Neptune "uranus.jpg" (Yes, the was not the best image choice.)
-Mass <= (0.00315*30)): #About Neptune "neptune.jpg"
-Mass <= (0.00315*300) #About Jupiter    "jupiter.jpg"
-Mass > (0.00315*300)): #Super-Jupiter "Bdwarf.png"
-
-Very small planets used Mercuries' texture, and unknown planets are listed as question marks.
-
-Stars are colored based on their spectral type, with unknown stars being green.
+Outside of our own solar system the planet's are textured based on their mass: with roughly
+* Very small planets (<0.000315) used Mercuries' texture
+* Earth Mass <= (0.00315*2)) planets #About Earth-Sized "kcloud.png"
+* Mass <= (0.00315*10)): #Super Earth "searth.png"
+* Mass <= (0.00315*15)): #About Mini-Neptune "uranus.jpg" (Yes, the was not the best image choice.)
+* Mass <= (0.00315*30)): #About Neptune "neptune.jpg"
+* Mass <= (0.00315*300) #About Jupiter    "jupiter.jpg"
+* Mass > (0.00315*300)): #Super-Jupiter "Bdwarf.png"
+* Unknown planets are listed as question marks.
+* Stars are colored based on their spectral type, with unknown stars being green.
 
 The green area is the habitable zone.  SystemNeo uses a basic habitable zone calculation based on star spectral type.
 
