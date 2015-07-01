@@ -7,7 +7,7 @@ This program:
 
 The following link shows the program in action: [Youtube Video](https://www.youtube.com/watch?v=kmeiwvAuM-Q&feature=youtu.be).  I apologize for the sound quality.
 
-### More information on the program:
+### More information on this project:
 
 **Primary Source of Data**
      The systemsNeo displays the contents of the Exoplanet Catalog, although it uses additional equations and heuristics to handle some of the missing data.
