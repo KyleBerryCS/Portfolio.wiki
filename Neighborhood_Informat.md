@@ -1,0 +1,7 @@
+This project, which I worked on along with Mathew Runde and James Kimball, was to take a design document that had been created by a previous group and use it to develop a functional prototype.
+
+The project was to create a website application.
+
+We decided to have the front-end be in C# and PHP, and the back-end in Python, but partway through the development process we began having issues integrating the two languages.  We decided that transferring the entire back-end to C# could be done within the time we have been given, and that doing that would be preferable to gambling on our ability to solve the integration issue.  The chance of us solving it in time was very high, but there was no reason to take any chance at all. 
+
+I personally had no prior experience with C#, so we decided it would be more efficient if I quickly walked my partners through recreating the back-end. To this end, I carefully explained how my python code worked, why it did certain things, answered questions, etc. so that my partners could implement it in C#.  It should be noted that the python code was never finished (since it wasn’t going to be used) and that a fair portion of my instructions regarded processes that I had not yet implemented/polished but understood well enough to walk someone else through creating it.  The transfer was completed over the course of ~7 hours.  
