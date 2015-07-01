@@ -1,6 +1,6 @@
 Welcome to my Portfolio's wiki!
 
-This portfolio currently contains 5 previous projects I worked on, either alone or with others.
+This portfolio currently contains 5 previous projects I worked on, either alone or with others. The Temporal Architect and Neighborhood Informant projects were done as part of a software design course, and I feel my experiences in that course are the most relevant with regards to future work in a business environment.
 
 Brief summary of projects (see individual pages for more information)
 * Temporal Architect - Design project, no code, worked with Matthew Runde and James Kimball.
