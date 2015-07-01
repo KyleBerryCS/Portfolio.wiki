@@ -10,9 +10,10 @@ The following link shows the program in action: [Youtube Video](https://www.yout
 ### More information on this project:
 
 **Primary Source of Data**
-     The program displays the contents of the Exoplanet Catalog, although it uses additional equations and heuristics to handle some of the missing data.
 
-Solar System Display
+The program displays the contents of the Exoplanet Catalog, although it uses additional equations and heuristics to handle some of the missing data.
+
+**Solar System Display**
     
 The systemsNeo exoplanet simulator will begin with a center area showing a three dimensional simulation of our solar system.  The side areas will contain partially transparent walls, which are described below.   You can change which system is shown in the center area via the menu options.
 The objects are initially shown at the following ratios:
