@@ -10,11 +10,11 @@ The following link shows the program in action: [Youtube Video](https://www.yout
 ### More information on this project:
 
 **Primary Source of Data**
-     The systemsNeo displays the contents of the Exoplanet Catalog, although it uses additional equations and heuristics to handle some of the missing data.
+     The program displays the contents of the Exoplanet Catalog, although it uses additional equations and heuristics to handle some of the missing data.
 
 Solar System Display
-     
-The systemsNeo exoplanet simulator will begin with a center area showing a three dimensional simulation of our solar system.  The side areas will contain partially transparent walls, which are described below.   You can change which system is shown in the center area via the menu option "".
+    
+The systemsNeo exoplanet simulator will begin with a center area showing a three dimensional simulation of our solar system.  The side areas will contain partially transparent walls, which are described below.   You can change which system is shown in the center area via the menu options.
 The objects are initially shown at the following ratios:
 
 * orbitScaleFactor = 0.00001 * 149597871  #Xml is in Au
@@ -40,7 +40,6 @@ The green area is the habitable zone.  SystemNeo uses a basic habitable zone cal
 The wall of systems displays 48 additional systems at a time in a more symbolic form.  Each sun in any given system (if binary or trinary) takes up an equal portion of the left-hand side of the container, with its planets arranged in front of their sun's bar.  The planet's distance from the bar and size relative to each other is reflective of whatever scale is being used in the center system.  Terrestrial planets use a picture of Mercury, while gas giants use a picture of Jupiter.   The green bar is the habitable zone.  SystemNeo uses a basic habitable zone calculation based on star spectral type.  Stars are colored based on their spectral type, with unknown stars being question marks.
 
 The systems on the wall change whenever "Next" or "Previous" is clicked in the change center systems submenu.  Also, filtering out systems changes which ones appear on the wall.
-
 
 **Filtering**
 
