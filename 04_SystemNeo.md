@@ -7,12 +7,12 @@ This program:
 
 The following link shows the program in action: [Youtube Video](https://www.youtube.com/watch?v=kmeiwvAuM-Q&feature=youtu.be).  I apologize for the sound quality.
 
-# More information on the program:
+### More information on the program:
 
-## Primary Source of Data
+**Primary Source of Data**
      The systemsNeo displays the contents of the Exoplanet Catalog, although it uses additional equations and heuristics to handle some of the missing data.
 
- Solar System Display
+Solar System Display
      
 The systemsNeo exoplanet simulator will begin with a center area showing a three dimensional simulation of our solar system.  The side areas will contain partially transparent walls, which are described below.   You can change which system is shown in the center area via the menu option "".
 The objects are initially shown at the following ratios:
@@ -35,19 +35,18 @@ Outside of our own solar system the planet's are textured based on their mass: w
 
 The green area is the habitable zone.  SystemNeo uses a basic habitable zone calculation based on star spectral type.
 
-Wall of Systems
+**Wall of Systems**
 
-     The wall of systems displays 48 additional systems at a time in a more symbolic form.  Each sun in any given system (if binary or trinary) takes up an equal portion of the left-hand side of the container, with its planets arranged in front of their sun's bar.  The planet's distance from the bar and size relative to each other is reflective of whatever scale is being used in the center system.  Terrestrial planets use a picture of Mercury, while gas giants use a picture of Jupiter.   The green bar is the habitable zone.  SystemNeo uses a basic habitable zone calculation based on star spectral type.  Stars are colored based on their spectral type, with unknown stars being question marks.
+The wall of systems displays 48 additional systems at a time in a more symbolic form.  Each sun in any given system (if binary or trinary) takes up an equal portion of the left-hand side of the container, with its planets arranged in front of their sun's bar.  The planet's distance from the bar and size relative to each other is reflective of whatever scale is being used in the center system.  Terrestrial planets use a picture of Mercury, while gas giants use a picture of Jupiter.   The green bar is the habitable zone.  SystemNeo uses a basic habitable zone calculation based on star spectral type.  Stars are colored based on their spectral type, with unknown stars being question marks.
 
 The systems on the wall change whenever "Next" or "Previous" is clicked in the change center systems submenu.  Also, filtering out systems changes which ones appear on the wall.
 
 
-Filtering
+**Filtering**
 
 It is possible to filter based on the presence or absence of planets, terrestrial planets, and gas giants.  Filtering by number of stars and number of planets is also possible.  Although the program keeps track of several other variables, the filters based on them are still in progress.
 
-
-Universe View
+**Universe View**
 
 Accessed via the menu, Universe view shows the position of every system in relation to the others.  Each system is labeled, although the systems all use a yellow sun to note their position.  The XML data for distance is in parsecs, and uses a *100 modifier.  Universe view replaces Center System View (The wall is still present).
 
