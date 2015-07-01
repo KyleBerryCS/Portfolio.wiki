@@ -1,6 +1,6 @@
 This project, which I worked on along with Mathew Runde and James Kimball, was to take a design document that had been created by a previous group and use it to develop a functional prototype.
 
-The project was to create a website application.
+The project was to create a website application that aided users in deciding what house(s) to buy in Chicago.  This included comparing the Crime Rates, Tax Increment Financing, Per Capita Income, and Hardship Index values of streets and districts.  This information was drawn from archives downloaded from the [Chicago data portal](https://data.cityofchicago.org/).
 
 We decided to have the front-end be in C# and PHP, and the back-end in Python, but partway through the development process we began having issues integrating the two languages.  We decided that transferring the entire back-end to C# could be done within the time we have been given, and that doing that would be preferable to gambling on our ability to solve the integration issue.  The chance of us solving it in time was very high, but there was no reason to take any chance at all. 
 
