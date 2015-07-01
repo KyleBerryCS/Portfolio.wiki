@@ -7,12 +7,12 @@ This program:
 
 The following link shows the program in action: [Youtube Video](https://www.youtube.com/watch?v=kmeiwvAuM-Q&feature=youtu.be).  I apologize for the sound quality.
 
-More information on the program:
+# More information on the program:
 
-Primary Source of Data
+## Primary Source of Data
      The systemsNeo displays the contents of the Exoplanet Catalog, although it uses additional equations and heuristics to handle some of the missing data.
 
-Solar System Display
+ Solar System Display
      
 The systemsNeo exoplanet simulator will begin with a center area showing a three dimensional simulation of our solar system.  The side areas will contain partially transparent walls, which are described below.   You can change which system is shown in the center area via the menu option "".
 The objects are initially shown at the following ratios:
